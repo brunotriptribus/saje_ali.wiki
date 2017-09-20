@@ -1,4 +1,4 @@
-Welcome to the saje_ali wiki!
+Bienvenue sur la page wiki du saje ali!
 
 # Partenaires clés
 
