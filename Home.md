@@ -1,5 +1,7 @@
 Bienvenue sur la page wiki du saje ali!
 
+Modèle d'affaire Logilibre - Ébauche
+
 # Partenaires clés
 
 1. Qui sont vos partenaires et fournisseurs indispensables ? (ou investisseurs,collaborateurs, associations,distributeurs, etc.)
